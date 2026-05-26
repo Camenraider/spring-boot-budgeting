@@ -4,7 +4,9 @@ import joao.budgeting.application.input.PersistTransactionInput;
 import joao.budgeting.application.output.TransactionOutput;
 import joao.budgeting.domain.Transaction;
 import joao.budgeting.domain.TransactionRepository;
+import org.springframework.stereotype.Service;
 
+@Service
 public class PersistTransactionUseCase {
     private final TransactionRepository transactionRepository;
 
